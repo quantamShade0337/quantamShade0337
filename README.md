@@ -1,8 +1,8 @@
-# hi, i'm ethan 👋
+# hi, i'm ethan <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="28px">
 
-<p align="left">
+<p>
   <img
-    src="https://readme-typing-svg.demolab.com?font=Geist&weight=500&size=22&pause=1000&color=58A6FF&width=520&lines=building+vaguely+useful+things;swift+%2F+swiftui;developer+tools;machine+learning;professional+side-quester"
+    src="https://readme-typing-svg.demolab.com?font=Geist&weight=500&size=20&pause=1200&color=58A6FF&width=600&lines=i+make+things+because+i+can;currently+on+another+side+quest;probably+rewriting+something+again;learning+whatever+the+project+needs;occasionally+finishing+things"
     alt="Typing SVG"
   />
 </p>
