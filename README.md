@@ -2,7 +2,7 @@
 
 <p>
   <img
-    src="https://readme-typing-svg.demolab.com?font=Geist&weight=500&size=20&pause=1200&color=58A6FF&width=600&lines=i+make+things+because+i+can;currently+on+another+side+quest;probably+rewriting+something+again;learning+whatever+the+project+needs;occasionally+finishing+things"
+    src="https://readme-typing-svg.demolab.com?font=Geist&weight=500&size=20&pause=1200&color=58A6FF&width=600&lines=currently+on+another+side+quest;probably+rewriting+something+again;learning+whatever+the+project+needs;occasionally+finishing+things"
     alt="Typing SVG"
   />
 </p>
