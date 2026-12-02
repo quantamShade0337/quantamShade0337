@@ -17,7 +17,7 @@ currently interested in **developer tools, ios/macOS apps, machine learning**, a
 
 `Swift` `SwiftUI` `Python` `TypeScript` `JavaScript` `HTML/CSS`
 
-`Xcode` `Git` `GitHub` `VS Code`
+`Xcode` `Git` `GitHub` `VS Code` `pytorch`
 
 ---
 
